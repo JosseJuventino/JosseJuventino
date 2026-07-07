@@ -7,7 +7,6 @@
 ## 🚀 About Me
 
 - 🔭 Currently building **POS & backoffice systems** for restaurant franchises — Next.js, HeroUI, TanStack Query and Zustand
-- 🎮 Developing **Ixchel: El Descenso**, a top-down pixel art roguelite inspired by Mesoamerican folklore (Unity + C#)
 - 🌱 Contributing to open source — recently worked on **native conditional questions** for [Cal.com](https://github.com/calcom/cal.com) booking forms
 - 🎨 I design in **Figma** before writing a single line of code — design systems, reusable components and prototypes
 - 💬 Ask me about **frontend architecture, UI/UX, game dev or electronic invoicing (DTE 🇸🇻)**
@@ -54,14 +53,14 @@
 ## 📈 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JosseJuventino&show_icons=true&bg_color=0A241A&title_color=19D175&icon_color=FFC600&text_color=FFFFFF&border_color=00A85A&hide_border=false" alt="Josse's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JosseJuventino&layout=compact&bg_color=0A241A&title_color=19D175&text_color=FFFFFF&border_color=00A85A&hide_border=false" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=JosseJuventino&show_icons=true&bg_color=0A241A&title_color=19D175&icon_color=FFC600&text_color=FFFFFF&border_color=00A85A&hide_border=false" alt="Josse's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JosseJuventino&layout=compact&bg_color=0A241A&title_color=19D175&text_color=FFFFFF&border_color=00A85A&hide_border=false" alt="Top languages" />
 </p>
 
 ## 🔗 Connect with Me
 
-- 📫 Email: [your@email.com](mailto:your@email.com) <!-- TODO: poner tu correo real -->
-- 💼 [LinkedIn](https://www.linkedin.com/in/jossejuventino) <!-- TODO: verificar URL -->
-- 🌐 [Portfolio](https://jossejuventino.dev) <!-- TODO: verificar que exista -->
+- 📫 Email: [your@email.com](mailto:jcastillo10b@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-juventino-c-223797200/) 
+- 🌐 [Portfolio](https://portfolio-joss.vercel.app/) 
 
-Feel free to explore my repos — if you want to talk about frontend, game dev or pixel art, my inbox is open. Let's build something cool together! 🚀
+Feel free to explore my repos, if you want to talk about frontend, game dev or pixel art, my inbox is open. Let's build something cool together! 🚀
