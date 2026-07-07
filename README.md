@@ -7,7 +7,6 @@
 ## 🚀 About Me
 
 - 🔭 Currently building **POS & backoffice systems** for restaurant franchises — Next.js, HeroUI, TanStack Query and Zustand
-- 🌱 Contributing to open source — recently worked on **native conditional questions** for [Cal.com](https://github.com/calcom/cal.com) booking forms
 - 🎨 I design in **Figma** before writing a single line of code — design systems, reusable components and prototypes
 - 💬 Ask me about **frontend architecture, UI/UX, game dev or electronic invoicing (DTE 🇸🇻)**
 - ⚡ Fun fact: I make **pixel art** and I'm slightly obsessed with Día de Muertos aesthetics 💀
