@@ -30,8 +30,6 @@ I'm a full-stack developer from El Salvador who enjoys building software that wo
 - Studying Computer Engineering at Universidad Centroamericana José Simeón Cañas (UCA).
 - Outside of work, I enjoy game development, pixel art and Día de Muertos aesthetics.
 
-> I enjoy the intersection of engineering and design: solving real problems without overlooking the experience of the people using the software.
-
 ## 02 / Selected projects
 
 A few projects from my two GitHub accounts that reflect what I like to build.
@@ -44,7 +42,7 @@ A few projects from my two GitHub accounts that reflect what I like to build.
 | **[Component Wizard](https://github.com/Josse2002/ComponentWizard)** | VS Code extension that simplifies React component scaffolding and creation. | VS Code Extension API, React |
 | **[Glow&Go](https://github.com/JosseJuventino/glow-go)** | Responsive beauty services catalog with typed content, category filters and WhatsApp booking links. | Astro, TypeScript, Tailwind CSS, daisyUI, Playwright |
 
-[Explore more repositories →](https://github.com/JosseJuventino?tab=repositories) · [Explore my other account →](https://github.com/Josse2002?tab=repositories)
+[Explore more repositories →](https://github.com/JosseJuventino?tab=repositories)
 
 ## 03 / Toolbox
 
@@ -121,19 +119,30 @@ I also pursue independent learning in software architecture, web development, al
 
 ## 06 / GitHub activity
 
-I have two GitHub accounts. Both are part of my development journey, from earlier experiments to current projects.
+<p align="center">
+  <sub>Two accounts, one continuous journey — from early experiments to current production-oriented work.</sub>
+</p>
 
-<div align="center">
-
-**[@JosseJuventino](https://github.com/JosseJuventino)**
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=JosseJuventino&amp;show_icons=true&amp;bg_color=0D1B16&amp;title_color=34D399&amp;icon_color=34D399&amp;text_color=DCE7E2&amp;border_color=254437" alt="GitHub statistics for JosseJuventino" />
-
-**[@Josse2002](https://github.com/Josse2002)**
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=Josse2002&amp;show_icons=true&amp;bg_color=0D1B16&amp;title_color=34D399&amp;icon_color=34D399&amp;text_color=DCE7E2&amp;border_color=254437" alt="GitHub statistics for Josse2002" />
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <strong>Main account</strong><br />
+      <a href="https://github.com/JosseJuventino">@JosseJuventino</a>
+      <br /><br />
+      <a href="https://github.com/JosseJuventino">
+        <img width="100%" src="https://github-stats-extended.vercel.app/api?username=JosseJuventino&amp;show_icons=true&amp;custom_title=JosseJuventino%20Stats&amp;bg_color=07110F&amp;title_color=22C55E&amp;icon_color=34D399&amp;text_color=E5F7ED&amp;border_color=14532D&amp;hide_border=false" alt="JosseJuventino GitHub statistics" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <strong>Legacy account</strong><br />
+      <a href="https://github.com/Josse2002">@Josse2002</a>
+      <br /><br />
+      <a href="https://github.com/Josse2002">
+        <img width="100%" src="https://github-stats-extended.vercel.app/api?username=Josse2002&amp;show_icons=true&amp;custom_title=Josse2002%20Stats&amp;bg_color=07110F&amp;title_color=22C55E&amp;icon_color=34D399&amp;text_color=E5F7ED&amp;border_color=14532D&amp;hide_border=false" alt="Josse2002 GitHub statistics" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 07 / Let's connect
 
@@ -145,11 +154,3 @@ I'm always happy to talk about software engineering, UI/UX, developer tools, gam
 - [Instagram](https://www.instagram.com/joss.tsx/)
 
 ---
-
-<div align="center">
-
-*Build useful things. Keep learning. Make them look good.*
-
-**Made in El Salvador 🇸🇻**
-
-</div>
